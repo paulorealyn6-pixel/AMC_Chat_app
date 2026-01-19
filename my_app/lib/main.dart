@@ -4,7 +4,7 @@ import 'package:flutter_gemini/flutter_gemini.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  await Gemini.init(apiKey: 'AIzaSyDlRfIGE8IbkhbN9rOv8hstl8DqWpToSEY');
+  await Gemini.init(apiKey: '');
   runApp(const ChatApp());
 }
 
